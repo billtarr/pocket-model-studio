@@ -73,8 +73,8 @@ export ANDROID_HOME=/path/to/android-sdk
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-APK 约 45 MB —— 几乎全是 `app/src/main/jniLibs` 里那 16 个 `.so`（未压缩 67 MB，其中
-`libsd_server.so` 独占 40 MB）压出来的。App 侧 Kotlin 代码不到 1 MB。
+APK 约 60 MB —— 几乎全是 `app/src/main/jniLibs` 里那 16 个 `.so`（其中
+`libsd_server.so` 独占 40 MB）。App 侧 Kotlin 代码不到 1 MB。
 
 ## 做一个模型包
 
